@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="CyberSecurity Banner">
-</p>
-
-<p align="center">
   <b>💻 Learn. Break. Build. Repeat.</b><br>
   Networking | Windows | Linux | Ethical Hacking
 </p>
