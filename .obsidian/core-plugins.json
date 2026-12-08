@@ -1,0 +1,13 @@
+{
+  "file-explorer": true,
+  "global-search": true,
+  "switcher": true,
+  "graph": true,
+  "backlink": true,
+  "templates": true,
+  "command-palette": true,
+  "outline": true,
+  "tag-pane": true,
+  "bookmarks": true,
+  "note-composer": true
+}

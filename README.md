@@ -30,7 +30,8 @@
 | 06 | [Scripts](06-scripts/README.md) | Custom Python & Bash automation scripts |
 | 07 | [Labs & Writeups](07-labs-and-writeups/README.md) | TryHackMe, HackTheBox, and PortSwigger lab writeups |
 
-> 📝 Use [Note Template](_templates/note-template.md) when adding a new topic note.
+> 📝 Use [Note Template](_templates/note-template.md) when adding a new topic note.  
+> 🟣 **Obsidian Users:** See [Obsidian + GitHub Setup Guide](OBSIDIAN-SETUP.md) (vault pre-configured in `.obsidian/`).
 
 ---
 
