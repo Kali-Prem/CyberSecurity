@@ -1,0 +1,19 @@
+# Obsidian personal workspace state (avoids noisy git diffs)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.trash/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python / Script artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
