@@ -24,5 +24,13 @@ jobs:
       - name: Install MkDocs Material
         run: pip install mkdocs-material
 
+      - name: Stage docs directory
+        run: |
+          mkdir -p docs
+          cp README.md docs/index.md
+          cp -r 01-networking 02-windows 03-linux 04-ethical-hacking 05-tools-and-cheatsheets 06-scripts 07-labs-and-writeups assets docs/
+
       - name: Deploy to GitHub Pages
+        env:
+          NO_MKDOCS_2_WARNING: "1"
         run: mkdocs gh-deploy --force

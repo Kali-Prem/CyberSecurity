@@ -6,13 +6,7 @@ site_description: Personal Cybersecurity Knowledge Base covering Networking, Win
 repo_name: Kali-Prem/CyberSecurity
 repo_url: https://github.com/Kali-Prem/CyberSecurity
 
-docs_dir: .
-exclude_docs: |
-  site/
-  _templates/
-  .github/
-  *.py
-  *.sh
+docs_dir: docs
 
 theme:
   name: material
@@ -87,7 +81,7 @@ extra:
 copyright: Copyright &copy; 2026 Prem Kumar (Kali) — Educational & Authorized Testing Only
 
 nav:
-  - Home: README.md
+  - Home: index.md
   - Networking:
       - 01-networking/README.md
       - Hardware & Software: 01-networking/01-hardware-and-software.md
