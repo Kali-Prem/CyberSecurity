@@ -1,15 +1,20 @@
 # CyberSecurity Knowledge Base
 
+<div class="terminal-bar">
+  <span><span class="status-dot"></span>root@kali-prem:~/cybersecurity# ./knowledge_base --status</span>
+  <span>ONLINE · 62+ NOTES · 5 SCRIPTS</span>
+</div>
+
 <img src="assets/banner.png" alt="CyberSecurity Banner" class="hero-banner">
 
-A structured, searchable **Cybersecurity & Ethical Hacking Knowledge Base** covering **Networking, Windows & Active Directory, Linux Administration, Ethical Hacking, Tool Cheatsheets, and Automation Scripts**.
+A clean, fast, and searchable **Cybersecurity & Ethical Hacking Knowledge Base** covering **Networking, Windows & Active Directory, Linux, Ethical Hacking, Tool Cheatsheets, and Automation Scripts**.
 
 [Start Ethical Hacking](04-ethical-hacking/README.md){ .md-button .md-button--primary }
 [Tools & Cheatsheets](05-tools-and-cheatsheets/README.md){ .md-button }
 [Automation Scripts](06-scripts/README.md){ .md-button }
 
-!!! tip "Fast Navigation"
-    Press **`/`** or **`Ctrl + K`** anywhere on this site to instantly search across **60+ notes, commands, ports, and payloads**.
+!!! tip "Instant Command & Note Search"
+    Press **`/`** or **`Ctrl + K`** anywhere on this site to search commands, ports, payloads, or concepts across all **62+ pages** in milliseconds.
 
 ---
 

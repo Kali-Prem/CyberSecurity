@@ -1,59 +1,173 @@
-/* Premium Cyber Dark Aesthetic for MkDocs Material */
+/* =========================================================
+   CyberSecurity Knowledge Base — Hacker Terminal UI Theme
+   ========================================================= */
+
 [data-md-color-scheme="slate"] {
-  --md-default-bg-color: #0b0f14;
+  --md-default-bg-color: #070a0f;
   --md-default-fg-color: #e6edf3;
-  --md-code-bg-color: #121821;
-  --md-primary-fg-color: #0d1117;
-  --md-accent-fg-color: #00e676;
+  --md-default-fg-color--light: #9fb0c3;
+  --md-code-bg-color: #0b1018;
+  --md-code-fg-color: #e6edf3;
+  --md-primary-fg-color: #0a0f16;
+  --md-primary-bg-color: #e6edf3;
+  --md-accent-fg-color: #00ff88;
+  --md-typeset-a-color: #00e5ff;
 }
 
+/* Subtle cyber grid background on dark mode */
+[data-md-color-scheme="slate"] .md-main {
+  background-image:
+    linear-gradient(rgba(0, 255, 136, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 136, 0.025) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Header & Navigation Tabs */
 .md-header {
-  border-bottom: 1px solid rgba(0, 230, 118, 0.2);
-  backdrop-filter: blur(10px);
+  background: rgba(10, 15, 22, 0.9) !important;
+  border-bottom: 1px solid rgba(0, 255, 136, 0.25);
+  backdrop-filter: blur(12px);
 }
 
 .md-tabs {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(10, 15, 22, 0.85) !important;
+  border-bottom: 1px solid rgba(0, 255, 136, 0.12);
 }
 
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  color: #00ff88 !important;
+}
+
+/* Sidebar Active Link */
+.md-nav__link--active {
+  color: #00ff88 !important;
+  font-weight: 600;
+}
+
+/* Terminal Status Pill on Homepage */
+.terminal-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.65rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  background: #0b111a;
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  color: #00ff88;
+  box-shadow: 0 0 18px rgba(0, 255, 136, 0.08);
+}
+
+.terminal-bar .status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00ff88;
+  margin-right: 6px;
+  box-shadow: 0 0 8px #00ff88;
+}
+
+/* Hero Banner */
 .hero-banner {
   width: 100%;
   border-radius: 12px;
-  border: 1px solid rgba(0, 230, 118, 0.22);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-  margin-bottom: 1.2rem;
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6), 0 0 24px rgba(0, 255, 136, 0.08);
+  margin-bottom: 1.25rem;
+}
+
+/* Hacker Buttons */
+.md-typeset .md-button {
+  border-radius: 8px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  border-color: rgba(0, 255, 136, 0.45);
+  color: #00ff88;
+  transition: all 0.2s ease;
+}
+
+.md-typeset .md-button:hover {
+  background-color: rgba(0, 255, 136, 0.12);
+  border-color: #00ff88;
+  box-shadow: 0 0 14px rgba(0, 255, 136, 0.22);
+}
+
+.md-typeset .md-button--primary {
+  background-color: #00ff88;
+  border-color: #00ff88;
+  color: #070a0f;
+  font-weight: 700;
+}
+
+.md-typeset .md-button--primary:hover {
+  background-color: #33ff9f;
+  border-color: #33ff9f;
+  color: #070a0f;
 }
 
 /* Grid Cards Upgrade */
 .md-typeset .grid.cards > ul > li {
   border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(18, 24, 33, 0.65);
+  border: 1px solid rgba(0, 255, 136, 0.16);
+  background: rgba(13, 19, 28, 0.85);
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .md-typeset .grid.cards > ul > li:hover {
   transform: translateY(-3px);
-  border-color: #00e676;
-  box-shadow: 0 8px 24px rgba(0, 230, 118, 0.12);
+  border-color: #00ff88;
+  box-shadow: 0 10px 28px rgba(0, 255, 136, 0.15);
 }
 
+/* Headings */
 .md-typeset h1 {
   font-weight: 700;
   letter-spacing: -0.02em;
+  border-bottom: 1px solid rgba(0, 255, 136, 0.2);
+  padding-bottom: 0.4rem;
 }
 
+.md-typeset h2 {
+  font-weight: 600;
+  border-left: 3px solid #00ff88;
+  padding-left: 0.6rem;
+}
+
+/* Code Blocks */
 .md-typeset pre > code {
   border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 255, 136, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
 }
 
+.md-typeset code {
+  border-radius: 4px;
+}
+
+.md-clipboard:hover {
+  color: #00ff88 !important;
+}
+
+/* Tables */
 .md-typeset table:not([class]) {
   border-radius: 8px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 255, 136, 0.18);
 }
 
 .md-typeset table:not([class]) th {
-  background-color: rgba(0, 230, 118, 0.1);
+  background-color: rgba(0, 255, 136, 0.12);
+  color: #00ff88;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+}
+
+.md-typeset table:not([class]) tr:hover td {
+  background-color: rgba(0, 255, 136, 0.04);
 }
