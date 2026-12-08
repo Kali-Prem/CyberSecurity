@@ -12,7 +12,7 @@
 ## 🧠 About This Repo
 
 > Personal **Cybersecurity Knowledge Base & Learning Lab** where I organize study notes, tool cheatsheets, automation scripts, and lab writeups.  
-> Formatted in standard Markdown so it works seamlessly in **Obsidian** (local) and **GitHub** (web/mobile).
+> 🌐 **Read Online (Searchable Wiki):** [kali-prem.github.io/CyberSecurity](https://kali-prem.github.io/CyberSecurity/)
 
 ⚠️ **Strictly for educational and authorized testing purposes only.**
 
@@ -30,8 +30,7 @@
 | 06 | [Scripts](06-scripts/README.md) | Custom Python & Bash automation scripts |
 | 07 | [Labs & Writeups](07-labs-and-writeups/README.md) | TryHackMe, HackTheBox, and PortSwigger lab writeups |
 
-> 📝 Use [Note Template](_templates/note-template.md) when adding a new topic note.  
-> 🟣 **Obsidian Users:** See [Obsidian + GitHub Setup Guide](OBSIDIAN-SETUP.md) (vault pre-configured in `.obsidian/`).
+> 📝 Use [Note Template](_templates/note-template.md) when adding a new topic note.
 
 ---
 
@@ -42,7 +41,7 @@
   <img src="https://img.shields.io/badge/Kali-Linux-blue?style=for-the-badge&logo=kalilinux">
   <img src="https://img.shields.io/badge/Python-green?style=for-the-badge&logo=python">
   <img src="https://img.shields.io/badge/Bash-black?style=for-the-badge&logo=gnubash">
-  <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white">
+  <img src="https://img.shields.io/badge/MkDocs-Material-00E676?style=for-the-badge&logo=materialformkdocs&logoColor=white">
 </p>
 
 ---

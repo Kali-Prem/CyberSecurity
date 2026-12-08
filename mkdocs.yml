@@ -1,0 +1,166 @@
+site_name: CyberSecurity Knowledge Base
+site_url: https://kali-prem.github.io/CyberSecurity/
+site_author: Prem Kumar (Kali)
+site_description: Personal Cybersecurity Knowledge Base covering Networking, Windows, Linux, Ethical Hacking, Tools Cheatsheets, and Automation Scripts.
+
+repo_name: Kali-Prem/CyberSecurity
+repo_url: https://github.com/Kali-Prem/CyberSecurity
+
+docs_dir: .
+exclude_docs: |
+  site/
+  _templates/
+  .github/
+  *.py
+  *.sh
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: green
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/shield-lock-outline
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Kali-Prem
+    - icon: fontawesome/solid/envelope
+      link: mailto:kali-prem@quicksend.ch
+
+copyright: Copyright &copy; 2026 Prem Kumar (Kali) — Educational & Authorized Testing Only
+
+nav:
+  - Home: README.md
+  - Networking:
+      - 01-networking/README.md
+      - Hardware & Software: 01-networking/01-hardware-and-software.md
+      - Network Introduction: 01-networking/02-network-intro.md
+      - Network Devices: 01-networking/03-network-devices.md
+      - Addressing - IPv4: 01-networking/04-addressing-ipv4.md
+      - Addressing - IPv6: 01-networking/05-addressing-ipv6.md
+      - Subnetting: 01-networking/06-subnetting.md
+      - Protocols & Ports: 01-networking/07-protocols-and-ports.md
+      - OSI & TCP/IP Models: 01-networking/08-osi-and-tcpip-model.md
+      - Router Information: 01-networking/09-router-information.md
+      - Router IOS Modes: 01-networking/10-router-ios-modes.md
+      - Router Basic Commands: 01-networking/11-router-basic-commands.md
+      - DHCP: 01-networking/12-dhcp.md
+      - Routing Protocols: 01-networking/13-routing-protocols.md
+      - Routing Redistribution: 01-networking/14-routing-redistribution.md
+      - Router Backup & Restore: 01-networking/15-router-backup-and-restore.md
+      - Router Password Recovery: 01-networking/16-router-password-recovery.md
+  - Windows:
+      - 02-windows/README.md
+      - Windows Introduction: 02-windows/01-windows-introduction.md
+      - Basic CMD Commands: 02-windows/02-basic-windows-commands.md
+      - Local User & Group: 02-windows/03-local-user-and-group.md
+      - Storage & Disk Management: 02-windows/04-storage-management.md
+      - Service - FTP (IIS): 02-windows/05-service-ftp.md
+      - Service - HTTP (IIS): 02-windows/06-service-http.md
+      - Service - DHCP: 02-windows/07-service-dhcp.md
+      - Service - DNS: 02-windows/08-service-dns.md
+      - Active Directory Intro: 02-windows/09-active-directory-intro.md
+      - Installing Active Directory: 02-windows/10-active-directory-installation.md
+      - AD User, Group & OU Management: 02-windows/11-ad-user-group-ou-management.md
+      - Group Policy (GPO): 02-windows/12-group-policy.md
+      - Install From Media (IFM): 02-windows/13-ifm-install-from-media.md
+      - Additional Domain Controller: 02-windows/14-additional-domain-controller.md
+  - Linux:
+      - 03-linux/README.md
+      - Linux Introduction: 03-linux/01-linux-introduction.md
+      - RHEL Installation: 03-linux/02-rhel-installation.md
+      - Terminal Commands: 03-linux/03-linux-commands.md
+      - Text Editors: 03-linux/04-linux-editors.md
+      - User & Group Management: 03-linux/05-user-and-group-management.md
+      - Permissions & Ownership: 03-linux/06-permissions-and-ownership.md
+      - Network Configuration: 03-linux/07-network-configuration.md
+      - Software Management: 03-linux/08-software-management.md
+      - FTP Server (vsftpd): 03-linux/09-ftp-installation.md
+      - HTTP Server (Apache): 03-linux/10-http-apache.md
+      - Network YUM Repository: 03-linux/11-network-yum.md
+      - Compression & Archiving: 03-linux/12-compression-and-archiving.md
+      - Remote Access (SSH & Telnet): 03-linux/13-remote-access-ssh-telnet.md
+      - File Sharing (NFS): 03-linux/14-file-sharing-nfs.md
+  - Ethical Hacking:
+      - 04-ethical-hacking/README.md
+      - Intro to Ethical Hacking: 04-ethical-hacking/01-intro-ethical-hacking.md
+      - Footprinting Overview: 04-ethical-hacking/02-footprinting-overview.md
+      - Footprinting (GUI & Web): 04-ethical-hacking/03-footprinting-gui-based.md
+      - Footprinting (CLI): 04-ethical-hacking/04-footprinting-cli-based.md
+      - Shodan Dorks: 04-ethical-hacking/05-shodan-dorks.md
+      - Social Engineering: 04-ethical-hacking/06-social-engineering.md
+      - Scanning & Nmap: 04-ethical-hacking/07-scanning-and-nmap.md
+      - Enumeration: 04-ethical-hacking/08-enumeration.md
+      - NetBIOS Enumeration: 04-ethical-hacking/09-netbios-enumeration.md
+      - SNMP Enumeration: 04-ethical-hacking/10-snmp-enumeration.md
+  - Tools & Cheatsheets:
+      - 05-tools-and-cheatsheets/README.md
+      - Nmap Cheatsheet: 05-tools-and-cheatsheets/01-nmap-cheatsheet.md
+      - Web Fuzzing (ffuf & gobuster): 05-tools-and-cheatsheets/02-web-fuzzing-ffuf-gobuster.md
+      - Burp Suite & Web Proxy: 05-tools-and-cheatsheets/03-burp-suite-and-web-proxy.md
+      - Password Cracking (Hydra, John, Hashcat): 05-tools-and-cheatsheets/04-hydra-and-password-cracking.md
+      - SQLMap Cheatsheet: 05-tools-and-cheatsheets/05-sqlmap-cheatsheet.md
+      - Wireshark & tcpdump: 05-tools-and-cheatsheets/06-wireshark-and-tcpdump.md
+      - Metasploit & msfvenom: 05-tools-and-cheatsheets/07-metasploit-cheatsheet.md
+      - Reverse Shells & File Transfers: 05-tools-and-cheatsheets/08-reverse-shells-and-transfers.md
+  - Scripts:
+      - 06-scripts/README.md
+  - Labs & Writeups:
+      - 07-labs-and-writeups/README.md

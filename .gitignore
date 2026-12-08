@@ -1,8 +1,5 @@
-# Obsidian personal workspace state (avoids noisy git diffs)
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/graph.json
-.trash/
+# MkDocs build output
+site/
 
 # OS & editor files
 .DS_Store
