@@ -1,5 +1,5 @@
 /* =========================================================
-   CyberSecurity Knowledge Base — Hacker Terminal UI Theme
+   CyberSecurity Knowledge Base — Clean Hacker Terminal UI
    ========================================================= */
 
 [data-md-color-scheme="slate"] {
@@ -24,13 +24,13 @@
 
 /* Header & Navigation Tabs */
 .md-header {
-  background: rgba(10, 15, 22, 0.9) !important;
-  border-bottom: 1px solid rgba(0, 255, 136, 0.25);
+  background: rgba(10, 15, 22, 0.92) !important;
+  border-bottom: 1px solid rgba(0, 255, 136, 0.22);
   backdrop-filter: blur(12px);
 }
 
 .md-tabs {
-  background: rgba(10, 15, 22, 0.85) !important;
+  background: rgba(10, 15, 22, 0.88) !important;
   border-bottom: 1px solid rgba(0, 255, 136, 0.12);
 }
 
@@ -39,47 +39,81 @@
   color: #00ff88 !important;
 }
 
-/* Sidebar Active Link */
 .md-nav__link--active {
   color: #00ff88 !important;
   font-weight: 600;
 }
 
-/* Terminal Status Pill on Homepage */
-.terminal-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  padding: 0.65rem 1rem;
-  margin-bottom: 1rem;
-  border-radius: 8px;
-  background: #0b111a;
-  border: 1px solid rgba(0, 255, 136, 0.3);
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.78rem;
-  color: #00ff88;
-  box-shadow: 0 0 18px rgba(0, 255, 136, 0.08);
+/* Clean Centered Hero Section */
+.hero-section {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto 2rem auto;
 }
 
-.terminal-bar .status-dot {
-  display: inline-block;
-  width: 8px;
-  height: 8px;
+.hero-banner {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 255, 136, 0.28);
+  box-shadow: 0 14px 38px rgba(0, 0, 0, 0.55), 0 0 24px rgba(0, 255, 136, 0.08);
+  margin-bottom: 1.4rem;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(0, 255, 136, 0.08);
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #00ff88;
+  margin-bottom: 0.85rem;
+}
+
+.hero-badge .status-dot {
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: #00ff88;
-  margin-right: 6px;
   box-shadow: 0 0 8px #00ff88;
 }
 
-/* Hero Banner */
-.hero-banner {
-  width: 100%;
-  border-radius: 12px;
-  border: 1px solid rgba(0, 255, 136, 0.3);
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6), 0 0 24px rgba(0, 255, 136, 0.08);
-  margin-bottom: 1.25rem;
+.hero-title {
+  font-size: 2.2rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.03em !important;
+  margin: 0.2rem 0 0.6rem 0 !important;
+  border-bottom: none !important;
+  padding-bottom: 0 !important;
+}
+
+.hero-subtitle {
+  font-size: 0.96rem;
+  color: #9fb0c3;
+  max-width: 640px;
+  margin: 0 auto 1.35rem auto;
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.hero-hint {
+  font-size: 0.78rem;
+  color: #7d8da1;
+  margin: 0;
 }
 
 /* Hacker Buttons */
@@ -111,21 +145,27 @@
   color: #070a0f;
 }
 
-/* Grid Cards Upgrade */
+/* Grid Cards */
+.md-typeset .grid.cards > ul {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
 .md-typeset .grid.cards > ul > li {
   border-radius: 12px;
   border: 1px solid rgba(0, 255, 136, 0.16);
   background: rgba(13, 19, 28, 0.85);
+  padding: 1.1rem 1.2rem;
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .md-typeset .grid.cards > ul > li:hover {
   transform: translateY(-3px);
   border-color: #00ff88;
-  box-shadow: 0 10px 28px rgba(0, 255, 136, 0.15);
+  box-shadow: 0 10px 28px rgba(0, 255, 136, 0.14);
 }
 
-/* Headings */
+/* Note Page Headings */
 .md-typeset h1 {
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -136,25 +176,19 @@
 .md-typeset h2 {
   font-weight: 600;
   border-left: 3px solid #00ff88;
-  padding-left: 0.6rem;
+  padding-left: 0.65rem;
 }
 
-/* Code Blocks */
+/* Code Blocks & Tables */
 .md-typeset pre > code {
   border-radius: 8px;
   border: 1px solid rgba(0, 255, 136, 0.18);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
-}
-
-.md-typeset code {
-  border-radius: 4px;
 }
 
 .md-clipboard:hover {
   color: #00ff88 !important;
 }
 
-/* Tables */
 .md-typeset table:not([class]) {
   border-radius: 8px;
   overflow: hidden;
