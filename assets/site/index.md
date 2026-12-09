@@ -5,7 +5,6 @@ hide:
 ---
 
 <div class="hero-section">
-  <img src="assets/banner.png" alt="CyberSecurity Banner" class="hero-banner">
   <div class="hero-badge"><span class="status-dot"></span> CYBERSECURITY KNOWLEDGE BASE · 62+ NOTES</div>
   <h1 class="hero-title">Learn. Break. Build. Repeat.</h1>
   <p class="hero-subtitle">
